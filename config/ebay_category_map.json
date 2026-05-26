@@ -1,0 +1,25 @@
+{
+  "default_category_id": "11854",
+  "keyword_rules": [
+    {
+      "keywords": ["化粧水", "ローション", "トナー", "美容液", "セラム", "乳液", "TONER", "SERUM"],
+      "category_id": "11854"
+    },
+    {
+      "keywords": ["シャンプー", "コンディショナー", "ヘア", "トリートメント", "SHAMPOO", "CONDITIONER"],
+      "category_id": "11863"
+    },
+    {
+      "keywords": ["マスク", "シートマスク", "パック", "MASK"],
+      "category_id": "31762"
+    },
+    {
+      "keywords": ["日焼け止め", "UV", "サンスクリーン", "SUNSCREEN"],
+      "category_id": "11863"
+    },
+    {
+      "keywords": ["歯磨き", "ハミガキ", "デンタル", "口腔", "TOOTHPASTE"],
+      "category_id": "31769"
+    }
+  ]
+}

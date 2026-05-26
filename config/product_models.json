@@ -1,0 +1,11 @@
+{
+  "game": {
+    "keywords": ["ゲーム", "ソフト", "switch", "ps4", "ps5", "3ds"],
+    "jan_prefixes": []
+  },
+  "camera": {
+    "keywords": ["カメラ", "レンズ", "canon", "nikon", "sony", "fujifilm", "olympus"],
+    "body_keywords": ["body", "ボディ", "一眼"],
+    "lens_keywords": ["lens", "レンズ", "単焦点", "zoom"]
+  }
+}

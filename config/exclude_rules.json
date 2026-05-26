@@ -1,0 +1,4 @@
+{
+  "exclude_keywords": ["Chocolate", "Snack", "Candy", "Food", "eSIM"],
+  "set_pattern": "(\\d+\\s?(pcs|pack|set)|x\\s?\\d+|BUNDLE)"
+}

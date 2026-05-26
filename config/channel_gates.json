@@ -1,0 +1,39 @@
+{
+  "gate_thresholds": {
+    "min_go_skus": 10,
+    "min_avg_margin_pct": 15.0,
+    "min_amazon_coverage_pct": 80.0,
+    "min_stock_skus": 5,
+    "min_total_profit_jpy": 30000,
+    "min_ebay_margin_pct": 12.0,
+    "min_ebay_eligible_skus": 5
+  },
+  "channels": {
+    "shopee_sg": {
+      "label": "Shopee SG",
+      "description": "初月の主戦場（既定で常時利用可）",
+      "requires_gates": []
+    },
+    "shopee_my": {
+      "label": "Shopee MY",
+      "description": "SG 安定後に追加",
+      "requires_gates": [
+        "min_go_skus",
+        "min_avg_margin_pct",
+        "min_amazon_coverage_pct",
+        "min_stock_skus"
+      ]
+    },
+    "ebay_us": {
+      "label": "eBay US",
+      "description": "SG/MY で実績が出てから",
+      "requires_gates": [
+        "min_go_skus",
+        "min_avg_margin_pct",
+        "min_total_profit_jpy",
+        "min_ebay_eligible_skus",
+        "ebay_auth_ready"
+      ]
+    }
+  }
+}

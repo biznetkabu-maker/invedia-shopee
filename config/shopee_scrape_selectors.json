@@ -1,0 +1,41 @@
+{
+  "item_selector": "li.shopee-search-item-result__item",
+  "title_anchor_selector": "a",
+  "safe_mode": true,
+  "scroll_steps": 8,
+  "scroll_wait_ms": 900,
+  "scroll_pixels_per_step": 800,
+  "max_items_per_run": 40,
+  "exclude_labels": ["Ad", "Sponsor"],
+  "exclude_mall": false,
+  "min_sold_at_scrape": 0,
+  "use_search_api_for_sold": false,
+  "use_item_api_for_sold": false,
+  "item_api_batch_size": 2,
+  "item_api_wait_ms": 800,
+  "max_price_fallback": 250,
+  "sold_selectors": [
+    "[class*=\"sold\"]",
+    "[class*=\"Sold\"]",
+    "[aria-label*=\"sold\" i]",
+    "[aria-label*=\"terjual\" i]"
+  ],
+  "price_selectors": [
+    "[class*=\"price\"] span",
+    "[class*=\"Price\"] span",
+    "[class*=\"price-current\"]"
+  ],
+  "sold_patterns": [
+    "([0-9][0-9.,]*\\+?)\\s*([kKmM]?)\\s*(?:sold|terjual|已售|件售出|dibeli|ขายแล้ว)",
+    "(?:sold|terjual|已售|dibeli)\\s*:?\\s*([0-9][0-9.,]*\\+?)\\s*([kKmM]?)"
+  ],
+  "sold_pattern": "([0-9][0-9.,]*\\+?)\\s*([kKmM]?)\\s*(?:sold|terjual|已售|dibeli)",
+  "price_patterns": [
+    "S\\$\\s*([0-9,.]+)",
+    "RM\\s*([0-9,.]+)",
+    "₱\\s*([0-9,.]+)",
+    "\\$\\s*([0-9,.]+)"
+  ],
+  "storage_key": "SHOPEE_ACCUM_DATA",
+  "session_keyword_key": "SHOPEE_SOURCE_KEYWORD"
+}
